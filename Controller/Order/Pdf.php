@@ -80,7 +80,7 @@ class Pdf extends Action
 
         $pdf = $this->orderPdfGenerator->getPdf($order);
         $fileName = sprintf(
-            'order-%s-%s.pdf',
+            'receipt-%s-%s.pdf',
             $order->getIncrementId(),
             $this->dateTime->date('Y-m-d_H-i-s')
         );
